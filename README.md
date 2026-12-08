@@ -47,7 +47,10 @@ Estou em busca de uma oportunidade profissional em desenvolvimento de software.
 <p align="center">
 <b>Back-end e banco de dados</b><br>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
@@ -65,12 +68,7 @@ Estou em busca de uma oportunidade profissional em desenvolvimento de software.
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ItaloMota-Dev/GereLocal">GereLocal</a></h3>
 <p>Protótipo web de gestão de estoque e vendas para pequenos comércios, desenvolvido em um <b>projeto de extensão universitária com foco social</b>. A proposta é simplificar essas tarefas com uma interface acessível e fácil de usar.</p>
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass" />
-</p>
+<p><b>Stack:</b> <code>React</code> <code>JavaScript</code> <code>Vite</code> <code>Sass</code></p>
 <details>
 <summary><b>Ver funcionalidades</b></summary>
 <ul>
@@ -85,17 +83,10 @@ Estou em busca de uma oportunidade profissional em desenvolvimento de software.
 </details>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ItaloMota-Dev/RachaMais">Racha+</a></h3>
+<h3><a href="https://github.com/Corolla11/Racha-mais-frontend">Racha+</a></h3>
 <p>Aplicação web, desenvolvida em equipe, para ajudar grupos a organizar tarefas e despesas e acompanhar como elas são divididas entre os participantes.</p>
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</p>
+<p><b>Stack:</b> <code>React</code> <code>Vite</code> <code>Node.js</code> <code>TypeScript</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Better Auth</code> <code>Resend</code></p>
+<p><a href="https://rachamais.vercel.app">Ver aplicação online →</a></p>
 <details>
 <summary><b>Ver funcionalidades</b></summary>
 <ul>
@@ -112,11 +103,7 @@ Estou em busca de uma oportunidade profissional em desenvolvimento de software.
 <td width="50%" valign="top">
 <h3><a href="https://github.com/gustavuhh1/unifor-biblioteca-app">Biblioteca Unifor</a></h3>
 <p>App de biblioteca universitária, desenvolvido em equipe, para registrar empréstimos, controlar o acervo e acompanhar o uso da biblioteca.</p>
-<p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-</p>
+<p><b>Stack:</b> <code>TypeScript</code> <code>React Native</code> <code>Expo</code> <code>NativeWind</code> <code>Firebase Authentication</code></p>
 <details>
 <summary><b>Ver funcionalidades</b></summary>
 <ul>
@@ -131,9 +118,7 @@ Estou em busca de uma oportunidade profissional em desenvolvimento de software.
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Diegofreitas-mend/IntegracaoArquivos">Arvendro Gestão</a></h3>
 <p>Sistema desenvolvido em equipe para registrar vendas e acompanhar o estoque, com as vendas integradas ao estoque por arquivos JSON.</p>
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-</p>
+<p><b>Stack:</b> <code>Python</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
 <details>
 <summary><b>Ver funcionalidades</b></summary>
 <ul>
